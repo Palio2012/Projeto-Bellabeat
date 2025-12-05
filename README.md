@@ -26,7 +26,7 @@ Para este projeto, optei por utilizar **Python** devido à sua capacidade de pro
 
 * **Linguagem:** Python
 * **Bibliotecas:** Pandas (manipulação), Matplotlib & Seaborn (visualização), Numpy.
-* **IDE:** Jupyter Notebook / Google Colab.
+* **IDE:** Microsoft VSCode.
 
 ---
 
