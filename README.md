@@ -46,7 +46,7 @@ Após a limpeza e análise dos dados, descobrimos padrões de comportamento impo
 2.  **Queda no Meio da Semana:** Houve uma queda notável na atividade física às terças e quartas-feiras.
 3.  **Rotina Sedentária:** Observou-se uma alta porcentagem de tempo sedentário (aprox. 31% do dia) e atividade leve, sugerindo que muitas usuárias possuem trabalhos de escritório/computador.
 
-(insira_o_link_da_imagem_do_gra<img width="865" height="629" alt="95a3a553-d18e-4a2c-991a-18f796e22757" src="https://github.com/user-attachments/assets/1b2e7e0c-138f-4a0e-859f-f46a027051dd" />
+<img width="865" height="629" alt="95a3a553-d18e-4a2c-991a-18f796e22757" src="https://github.com/user-attachments/assets/1b2e7e0c-138f-4a0e-859f-f46a027051dd" />
 
 *(Gráfico gerado durante a análise: Média de Passos por Dia da Semana)*
 
