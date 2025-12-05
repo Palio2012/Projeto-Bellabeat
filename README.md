@@ -73,7 +73,7 @@ Com base nos insights, as seguintes estratégias foram sugeridas para a campanha
 
 **Daniel Baldassi**
 
-* [LinkedIn]([SEU_LINK_DO_LINKEDIN_AQUI](https://www.linkedin.com/in/danielbaldassi/))
-* [Portfólio]([SEU_LINK_DO_PORTFOLIO_SE_TIVER](https://github.com/Palio2012))
+* ([LinkedIn](https://www.linkedin.com/in/danielbaldassi/))
+* ([Portfolio](https://github.com/Palio2012))
 
 ---
